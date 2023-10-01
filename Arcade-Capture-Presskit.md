@@ -26,7 +26,12 @@ Welcome to the Arcade Capture Presskit!
 ![mapassets_tilemap_sheet](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/31372959-dd13-4727-a7d5-87b02aaf591f)
 <br> Concept Art for Map Assets
 ## Key Artwork
-
+![Towers2](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/84a7be72-b534-4389-80ea-9b4c2291d127)
+<br> Arcade Machine Sprites <br>
+![Enemies](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/8d718320-50d2-4245-bdfe-19e96acfc112)
+<br> Customer Type Sprites <br>
+![UI](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/7cd3acc0-62e4-491f-b274-86eb11fbdf7c)
+<br> UI and Level Layout <br>
 # Our Team
 ## About Us
 
