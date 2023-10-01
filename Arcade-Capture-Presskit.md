@@ -7,6 +7,15 @@ Arcade Capture is a tower defence game centred around an arcade. The player is t
 Jump Quest started out as a group at Swinburne University of Technology. The subject we formed our group in was Games and Interactivity Project 1. For our capstone assignment, our goal was to make a full game by the end of the year and present it at PAXAus. We started out by making a game called BitJumper, which was a platformer focusing on a graphic-changing mechanic. We decided about halfway into the year that the game wasn’t unique enough that the group wanted to continue developing it. We made the tough decision to scrap the game and start fresh with our final game: Arcade Capture.
 # Our Game
 ## Features
+* Explore! Experience up to 9 classic arcade games reimagined in a tower defense setting, ranging from well known titles, such as Pac-man, to some less well known titles, such as Donpachi.
+
+* Strategise! Develop your arcade’s assortment of arcade machines to capture the attention of up to 9 different customer types.
+
+* Experiment! Try various combinations of arcade machines, each featuring 3 levels of upgrades, providing new ways for you to overcome each wave of customers.
+
+* Classic pixel art style! Enjoy the games simplistic pixel art style that captures the classic arcade game feel, while keeping the complexity of modern pixel art.
+
+* Upbeat Soundtrack! Energetic and retro soundtrack, to capture the arcade style.
 
 ## Factsheet
 **Developer**: Jump Quest (Group formed as a project from Swinburne University of Technology)
