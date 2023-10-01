@@ -23,7 +23,7 @@ Welcome to the Arcade Capture Presskit!
 
 ## Concept Art
 
-## Key Art
+## Key Artwork
 
 # Our Team
 ## About Us
