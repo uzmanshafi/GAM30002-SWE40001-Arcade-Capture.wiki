@@ -1,7 +1,7 @@
-## Description
+# Description
 
-## The UI
+# The UI
 
-## The Arcade Machines
+# The Arcade Machines
 
-## The Customers
+# The Customers
