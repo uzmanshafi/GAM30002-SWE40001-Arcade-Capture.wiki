@@ -72,7 +72,7 @@ Donkey Kong Arcade Machine<br>
 <br> UI and Level Layout <br>
 # Our Team
 ## About Us
-The team consists of 4 game designers and 4 programmers. We all started out as students going into year 3 or above. Games and Interactivity Projects 1 & 2 are our capstone for the Games and Interactivity course at Swinburne University of Technology. Through brainstorming and constant weekly meetings, we came out with the idea for our game Arcade Capture. Time and effort from every member were needed to develop our final game.
+The team consists of 4 game designers and 4 programmers. We all started out as students going into year 3 or above. Games and Interactivity Projects 1 & 2 are our capstone for the Games and Interactivity course at Swinburne University of Technology. Through brainstorming and constant weekly meetings, we came out with the idea for our game Arcade Capture. Time and effort from every member were needed to develop our final game. All of our designers have experience making games throughout the course of our degree, on a smaller scale.
 ## Credits
 **Game Designers**:
 <br>
