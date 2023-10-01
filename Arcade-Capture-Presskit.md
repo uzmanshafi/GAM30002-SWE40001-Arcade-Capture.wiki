@@ -66,23 +66,23 @@ Donkey Kong Arcade Machine<br>
 The team consists of 4 game designers and 4 programmers. We all started out as students going into year 3 or above. Games and Interactivity Projects 1 & 2 are our capstone for the Games and Interactivity course at Swinburne University of Technology. Through brainstorming and constant weekly meetings, we came out with the idea for our game Arcade Capture. Time and effort from every member were needed to develop our final game.
 ## Credits
 **Game Designers**:
-<br><br>
+<br>
 Jordan Le - Producer, Level Designer, Mechanic Designer, UI Artist
-<br><br>
+<br>
 Nathan Hocking - Writer, Mechanic Designer, Artist, Social Media Manager
-<br><br>
+<br>
 Paul Daniel Mihai - Sound Designer, Mechanic Designer, Lead Artist
-<br><br>
+<br>
 Son Nguyen - VFX Designer
 <br><br>
 **Programmers**: 
-<br><br>
+<br>
 Liam O’Brien - Producer, UI Programmer, Menu Programmer
-<br><br>
+<br>
 Austin Lane - Programmer
-<br><br>
+<br>
 Shafi Uzman Fassy - Programmer, Concept Artist
-<br><br>
+<br>
 William Owen - Programmer, Software Architect
 ## Contacts
 Twitter: https://twitter.com/Arcade_Capture
