@@ -18,11 +18,11 @@ Jump Quest started out as a group at Swinburne University of Technology. The sub
 * Upbeat Soundtrack! Energetic and retro soundtrack, to capture the arcade style.
 
 ## Factsheet
-**Developer**: Jump Quest (Group formed as a project from Swinburne University of Technology)
+**Developer**: Jump Quest (Team formed as a project from Swinburne University of Technology)
 
-**Release Date**: PAXAus: 6-8th of October - Final Submission: End of Semester: 30th of October - 3rd of November
+**Demo Release Date**: PAXAus: 6-8th of October - Final Submission: End of Semester: 30th of October - 3rd of November
 
-**Platforms**: PC (itch.io) - The game will be delivered on PC through Unity due to existing experience with projects on the platform with C#.
+**Platforms**: PC (itch.io)
 
 **Price**: Free to Play
 # Gallery
