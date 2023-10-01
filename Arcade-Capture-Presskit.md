@@ -2,7 +2,7 @@
 
 Welcome to the Arcade Capture Presskit! 
 ## Description
-
+Arcade Capture is a tower defence game centred around an arcade. The player is tasked with keeping the store rating high by managing their arcade machines, to ‘capture’ the customers. They must manage their income to purchase arcade machines, to engage with the various types of customers that will frequent the arcade. The arcade machines are all derived from real-world arcade games, referencing each of the games through their mechanics and appearances.
 ## History
 
 # Our Game
@@ -36,5 +36,12 @@ Welcome to the Arcade Capture Presskit!
 ## About Us
 
 ## Credits
-
+Jordan Le - Producer, Level Designer, Mechanic Designer, UI Artist
+Nathan Hocking - Writer, Mechanic Designer, Artist, Social Media Manager
+Paul Daniel Mihai - Sound Designer, Mechanic Designer, Lead Artist
+Son Nguyen - VFX Designer
+Liam O’Brien - Producer, UI Programmer, Menu Programmer
+Austin Lane - Programmer
+Shafi Uzman Fassy - Programmer, Concept Artist
+William Owen - Programmer, Software Architect
 ## Contacts
