@@ -30,7 +30,7 @@ Welcome to the Arcade Capture Presskit!
 <br> Arcade Machine Sprites <br>
 ![Enemies](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/8d718320-50d2-4245-bdfe-19e96acfc112)
 <br> Customer Type Sprites <br>
-![UI](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/7cd3acc0-62e4-491f-b274-86eb11fbdf7c)
+![UI](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/7c9b9800-7ee2-4124-9ac2-f4053d5ccac7)
 <br> UI and Level Layout <br>
 # Our Team
 ## About Us
