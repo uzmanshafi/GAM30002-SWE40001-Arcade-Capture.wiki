@@ -19,7 +19,7 @@ Welcome to the Arcade Capture Presskit!
 # Gallery
 ## Videos
 
-`<h2 style="color:Orange;">Logo</h2>`
+## Logo
 
 ## Concept Art
 
@@ -29,5 +29,5 @@ Welcome to the Arcade Capture Presskit!
 ## About Us
 
 ## Credits
-
+Hello
 ## Contacts
