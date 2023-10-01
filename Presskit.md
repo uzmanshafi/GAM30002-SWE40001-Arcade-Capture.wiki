@@ -6,8 +6,6 @@ Welcome to the Arcade Capture Presskit!
 ## History
 
 # Our Game
-## Description
-
 ## The UI
 
 ## The Arcade Machines
@@ -29,5 +27,5 @@ Welcome to the Arcade Capture Presskit!
 ## About Us
 
 ## Credits
-Hello
+
 ## Contacts
