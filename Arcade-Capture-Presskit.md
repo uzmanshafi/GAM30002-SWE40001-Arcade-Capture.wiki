@@ -94,8 +94,8 @@ Shafi Uzman Fassy - Programmer, Concept Artist
 <br>
 William Owen - Programmer, Software Architect
 ## Contacts
-Twitter: https://twitter.com/Arcade_Capture
-<br><br>
+Twitter: https://twitter.com/Arcade_Capture <br>
+Itch.io: Coming Soon<br>
 Email: <br>
 [103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Jordan Le)<br>
 [103614365@student.swin.edu.au](mailto:103614365@student.swin.edu.au) (Nathan Hocking)<br>
