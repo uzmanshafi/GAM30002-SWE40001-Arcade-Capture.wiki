@@ -67,13 +67,13 @@ The team consists of 4 game designers and 4 programmers. We all started out as s
 ## Credits
 **Game Designers**:
 <br>
-Jordan Le - Producer, Level Designer, Mechanic Designer, UI Artist
+Jordan Le - Producer, Level Design, Mechanic Design, UI Artist
 <br>
-Nathan Hocking - Writer, Mechanic Designer, Artist, Social Media Manager
+Nathan Hocking - Writer, Mechanic Design, Artist, Social Media Manager
 <br>
-Paul Daniel Mihai - Sound Designer, Mechanic Designer, Lead Artist
+Paul Daniel Mihai - Sound Design, Mechanic Design, Lead Artist
 <br>
-Son Nguyen - VFX Designer
+Son Nguyen - VFX Design
 <br><br>
 **Programmers**: 
 <br>
