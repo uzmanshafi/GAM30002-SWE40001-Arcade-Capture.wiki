@@ -49,16 +49,16 @@ Donkey Kong Arcade Machine<br>
 ![aracade2](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/1e1c1063-d697-4a4b-aa8a-eb8c5b841f22)
 ![aracade3](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/dcf34f5b-e786-44a9-94d5-3883cc80986c)
 ![aracade4](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/4f48b7e7-6104-4489-8678-04ea273bbd2f)
-<br>Concept Art For Arcade Machine Sprites <br>
+<br>Concept Art For Arcade Machine Sprites <br><br>
 ![NormalTitle](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/3b0b708a-0569-4127-9198-560763f75120)
-<br> Concept of Arcade Capture Logo <br>
+<br> Concept of Arcade Capture Logo <br><br>
 ![mapassets_tilemap_sheet](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/31372959-dd13-4727-a7d5-87b02aaf591f)
 <br> Concept Art for Map Assets
 ## Key Artwork
 ![Towers2](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/84a7be72-b534-4389-80ea-9b4c2291d127)
-<br> Arcade Machine Sprites <br>
+<br> Arcade Machine Sprites <br><br>
 ![Enemies](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/8d718320-50d2-4245-bdfe-19e96acfc112)
-<br> Customer Type Sprites <br>
+<br> Customer Type Sprites <br><br>
 ![UI](https://github.com/uzmanshafi/GAM30002-SWE40001-Arcade-Capture/assets/114372036/7c9b9800-7ee2-4124-9ac2-f4053d5ccac7)
 <br> UI and Level Layout <br>
 # Our Team
@@ -88,11 +88,10 @@ William Owen - Programmer, Software Architect
 Twitter: https://twitter.com/Arcade_Capture
 <br><br>
 Email: 
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Jordan Le)
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Nathan Hocking)
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Paul Daniel Mihai)
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Son Nguyen)
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Liam O’Brien)
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Austin Lane)
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Shafi Uzman Fassy)
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (William Owen)
+[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Jordan Le)<br>
+[103614365@student.swin.edu.au](mailto:103614365@student.swin.edu.au) (Nathan Hocking)<br>
+[103066063@student.swin.edu.au](mailto:103066063@student.swin.edu.au) (Paul Daniel Mihai)<br>
+[102142496@student.swin.edu.au](mailto:102142496@student.swin.edu.au) (Son Nguyen)<br>
+[103551721@student.swin.edu.au](mailto:103551721@student.swin.edu.au) (Liam O’Brien)<br>
+[103616510@student.swin.edu.au](mailto:103616510@student.swin.edu.au) (Austin Lane)<br>
+[102608927@student.swin.edu.au](mailto:102608927@student.swin.edu.au) (Shafi Uzman Fassy)<br>
