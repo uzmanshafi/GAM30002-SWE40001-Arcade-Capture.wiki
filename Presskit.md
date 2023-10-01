@@ -6,11 +6,7 @@ Welcome to the Arcade Capture Presskit!
 ## History
 
 # Our Game
-## The UI
-
-## The Arcade Machines
-
-## The Customers
+## Features
 
 ## Factsheet
 
