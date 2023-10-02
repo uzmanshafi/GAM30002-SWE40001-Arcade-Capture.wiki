@@ -97,8 +97,8 @@ William Owen - Programmer, Software Architect
 Twitter: https://twitter.com/Arcade_Capture <br>
 Itch.io: _Coming Soon_<br>
 Email: <br>
-[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Jordan Le)<br>
-[103614365@student.swin.edu.au](mailto:103614365@student.swin.edu.au) (Nathan Hocking)<br>
+[103614365@student.swin.edu.au](mailto:103614365@student.swin.edu.au) (Jordan Le)<br>
+[103598980@student.swin.edu.au](mailto:103598980@student.swin.edu.au) (Nathan Hocking)<br>
 [103066063@student.swin.edu.au](mailto:103066063@student.swin.edu.au) (Paul Daniel Mihai)<br>
 [102142496@student.swin.edu.au](mailto:102142496@student.swin.edu.au) (Son Nguyen)<br>
 [103551721@student.swin.edu.au](mailto:103551721@student.swin.edu.au) (Liam O’Brien)<br>
