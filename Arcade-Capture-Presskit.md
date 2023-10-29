@@ -93,6 +93,8 @@ Austin Lane - Programmer
 Shafi Uzman Fassy - Programmer, Concept Artist
 <br>
 William Owen - Programmer, Software Architect
+<br>
+Drew Goltsos - Contracted Music Composer
 ## Contacts
 Twitter: https://twitter.com/Arcade_Capture <br>
 Itch.io: _Coming Soon_<br>
@@ -104,3 +106,5 @@ Email: <br>
 [103551721@student.swin.edu.au](mailto:103551721@student.swin.edu.au) (Liam O’Brien)<br>
 [103616510@student.swin.edu.au](mailto:103616510@student.swin.edu.au) (Austin Lane)<br>
 [102608927@student.swin.edu.au](mailto:102608927@student.swin.edu.au) (Shafi Uzman Fassy)<br>
+[drewgoltsos@gmail.com](mailto:drewgoltsos@gmail.com) (Drew Goltsos)<br>
+
